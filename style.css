@@ -1,6 +1,8 @@
 :root {
   --ocean-blue: #1a9bb5;
   --turquoise: #2ab8a0;
+  --purple: #5423d2;
+  --red: #d23838;
   --sand: #f0d98a;
   --deep-sea: #0d5e6e;
   --white-foam: rgba(255, 255, 255, 0.9);
@@ -148,6 +150,16 @@ header p {
 
 .badge.entertainment {
   background: var(--turquoise);
+  color: #fff;
+}
+
+.badge.store {
+  background: var(--purple);
+  color: #fff;
+}
+
+.badge.health {
+  background: var(--red);
   color: #fff;
 }
 
